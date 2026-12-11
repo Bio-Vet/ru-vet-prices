@@ -5,16 +5,16 @@ priem-terapevta,Первичный приём терапевта,Initial GP cons
 priem-terapevta,Первичный приём терапевта,Initial GP consultation,D,Москва,клиника,1850
 priem-terapevta,Первичный приём терапевта,Initial GP consultation,E,Москва,клиника,1975
 priem-terapevta,Первичный приём терапевта,Initial GP consultation,F,Москва,сеть,3800
-priem-terapevta,Первичный приём терапевта,Initial GP consultation,G,Москва,сеть,1800
+priem-terapevta,Первичный приём терапевта,Initial GP consultation,G,Москва,сеть,2100
 priem-terapevta,Первичный приём терапевта,Initial GP consultation,H,Москва,сеть,1500
 priem-terapevta,Первичный приём терапевта,Initial GP consultation,I,Москва,сеть,3500
 priem-terapevta,Первичный приём терапевта,Initial GP consultation,J,Москва,клиника,1800
 priem-terapevta,Первичный приём терапевта,Initial GP consultation,K,Москва,сеть,1200
 priem-terapevta,Первичный приём терапевта,Initial GP consultation,L,Москва,клиника,3590
-priem-terapevta,Первичный приём терапевта,Initial GP consultation,M,Санкт-Петербург,сеть,2200
+priem-terapevta,Первичный приём терапевта,Initial GP consultation,M,Санкт-Петербург,сеть,2300
 priem-terapevta,Первичный приём терапевта,Initial GP consultation,N,Санкт-Петербург,сеть,2500
 priem-terapevta,Первичный приём терапевта,Initial GP consultation,O,Санкт-Петербург,сеть,4500
-priem-terapevta,Первичный приём терапевта,Initial GP consultation,P,Санкт-Петербург,сеть,2300
+priem-terapevta,Первичный приём терапевта,Initial GP consultation,P,Санкт-Петербург,сеть,2750
 priem-terapevta,Первичный приём терапевта,Initial GP consultation,Q,Краснодар,сеть,1100
 priem-terapevta,Первичный приём терапевта,Initial GP consultation,R,Казань,клиника,3000
 priem-terapevta,Первичный приём терапевта,Initial GP consultation,S,Новосибирск,сеть,2000
@@ -33,14 +33,14 @@ povtorny-priem,Повторный приём терапевта,Follow-up GP con
 povtorny-priem,Повторный приём терапевта,Follow-up GP consultation,C,Москва,клиника,5300
 povtorny-priem,Повторный приём терапевта,Follow-up GP consultation,D,Москва,клиника,1400
 povtorny-priem,Повторный приём терапевта,Follow-up GP consultation,E,Москва,клиника,1375
-povtorny-priem,Повторный приём терапевта,Follow-up GP consultation,G,Москва,сеть,1500
+povtorny-priem,Повторный приём терапевта,Follow-up GP consultation,G,Москва,сеть,1800
 povtorny-priem,Повторный приём терапевта,Follow-up GP consultation,I,Москва,сеть,3000
 povtorny-priem,Повторный приём терапевта,Follow-up GP consultation,J,Москва,клиника,1000
 povtorny-priem,Повторный приём терапевта,Follow-up GP consultation,L,Москва,клиника,2810
-povtorny-priem,Повторный приём терапевта,Follow-up GP consultation,M,Санкт-Петербург,сеть,1300
+povtorny-priem,Повторный приём терапевта,Follow-up GP consultation,M,Санкт-Петербург,сеть,1400
 povtorny-priem,Повторный приём терапевта,Follow-up GP consultation,N,Санкт-Петербург,сеть,2000
 povtorny-priem,Повторный приём терапевта,Follow-up GP consultation,O,Санкт-Петербург,сеть,3700
-povtorny-priem,Повторный приём терапевта,Follow-up GP consultation,P,Санкт-Петербург,сеть,2000
+povtorny-priem,Повторный приём терапевта,Follow-up GP consultation,P,Санкт-Петербург,сеть,2400
 povtorny-priem,Повторный приём терапевта,Follow-up GP consultation,Q,Краснодар,сеть,800
 povtorny-priem,Повторный приём терапевта,Follow-up GP consultation,R,Казань,клиника,2300
 povtorny-priem,Повторный приём терапевта,Follow-up GP consultation,S,Новосибирск,сеть,1500
@@ -68,7 +68,7 @@ priem-uzkogo,Первичный приём узкого специалиста,I
 priem-uzkogo,Первичный приём узкого специалиста,Initial specialist consultation,M,Санкт-Петербург,сеть,3000
 priem-uzkogo,Первичный приём узкого специалиста,Initial specialist consultation,N,Санкт-Петербург,сеть,3500
 priem-uzkogo,Первичный приём узкого специалиста,Initial specialist consultation,O,Санкт-Петербург,сеть,4500
-priem-uzkogo,Первичный приём узкого специалиста,Initial specialist consultation,P,Санкт-Петербург,сеть,3000
+priem-uzkogo,Первичный приём узкого специалиста,Initial specialist consultation,P,Санкт-Петербург,сеть,4000
 priem-uzkogo,Первичный приём узкого специалиста,Initial specialist consultation,Q,Краснодар,сеть,1800
 priem-uzkogo,Первичный приём узкого специалиста,Initial specialist consultation,R,Казань,клиника,3000
 priem-uzkogo,Первичный приём узкого специалиста,Initial specialist consultation,S,Новосибирск,сеть,3000
@@ -86,28 +86,28 @@ priem-nochnoy,Ночной / экстренный приём,Night / emergency c
 priem-nochnoy,Ночной / экстренный приём,Night / emergency consultation,F,Москва,сеть,7600
 priem-nochnoy,Ночной / экстренный приём,Night / emergency consultation,J,Москва,клиника,2200
 priem-nochnoy,Ночной / экстренный приём,Night / emergency consultation,K,Москва,сеть,2000
-priem-nochnoy,Ночной / экстренный приём,Night / emergency consultation,M,Санкт-Петербург,сеть,2500
+priem-nochnoy,Ночной / экстренный приём,Night / emergency consultation,M,Санкт-Петербург,сеть,2600
 priem-nochnoy,Ночной / экстренный приём,Night / emergency consultation,O,Санкт-Петербург,сеть,3700
-priem-nochnoy,Ночной / экстренный приём,Night / emergency consultation,P,Санкт-Петербург,сеть,3000
+priem-nochnoy,Ночной / экстренный приём,Night / emergency consultation,P,Санкт-Петербург,сеть,3600
 priem-nochnoy,Ночной / экстренный приём,Night / emergency consultation,R,Казань,клиника,2500
 priem-nochnoy,Ночной / экстренный приём,Night / emergency consultation,U,Краснодар,сеть,500
 priem-nochnoy,Ночной / экстренный приём,Night / emergency consultation,AD,Екатеринбург,клиника,4400
 kastratsiya-kota,Кастрация кота,Cat neuter (male),A,Москва,сеть,6303
 kastratsiya-kota,Кастрация кота,Cat neuter (male),B,Москва,клиника,12720
-kastratsiya-kota,Кастрация кота,Cat neuter (male),C,Москва,клиника,4650
+kastratsiya-kota,Кастрация кота,Cat neuter (male),C,Москва,клиника,12000
 kastratsiya-kota,Кастрация кота,Cat neuter (male),D,Москва,клиника,3435
 kastratsiya-kota,Кастрация кота,Cat neuter (male),E,Москва,клиника,5700
 kastratsiya-kota,Кастрация кота,Cat neuter (male),F,Москва,сеть,7000
-kastratsiya-kota,Кастрация кота,Cat neuter (male),G,Москва,сеть,5500
+kastratsiya-kota,Кастрация кота,Cat neuter (male),G,Москва,сеть,6500
 kastratsiya-kota,Кастрация кота,Cat neuter (male),H,Москва,сеть,6200
-kastratsiya-kota,Кастрация кота,Cat neuter (male),I,Москва,сеть,8000
+kastratsiya-kota,Кастрация кота,Cat neuter (male),I,Москва,сеть,8500
 kastratsiya-kota,Кастрация кота,Cat neuter (male),J,Москва,клиника,4800
 kastratsiya-kota,Кастрация кота,Cat neuter (male),K,Москва,сеть,5800
 kastratsiya-kota,Кастрация кота,Cat neuter (male),L,Москва,клиника,8570
-kastratsiya-kota,Кастрация кота,Cat neuter (male),M,Санкт-Петербург,сеть,4500
+kastratsiya-kota,Кастрация кота,Cat neuter (male),M,Санкт-Петербург,сеть,4700
 kastratsiya-kota,Кастрация кота,Cat neuter (male),N,Санкт-Петербург,сеть,5500
 kastratsiya-kota,Кастрация кота,Cat neuter (male),O,Санкт-Петербург,сеть,6000
-kastratsiya-kota,Кастрация кота,Cat neuter (male),P,Санкт-Петербург,сеть,3000
+kastratsiya-kota,Кастрация кота,Cat neuter (male),P,Санкт-Петербург,сеть,3500
 kastratsiya-kota,Кастрация кота,Cat neuter (male),Q,Краснодар,сеть,4200
 kastratsiya-kota,Кастрация кота,Cat neuter (male),R,Казань,клиника,5000
 kastratsiya-kota,Кастрация кота,Cat neuter (male),S,Новосибирск,сеть,6600
@@ -128,13 +128,13 @@ sterilizatsiya-koshki,Стерилизация кошки,Cat spay (female),C,М
 sterilizatsiya-koshki,Стерилизация кошки,Cat spay (female),D,Москва,клиника,4550
 sterilizatsiya-koshki,Стерилизация кошки,Cat spay (female),E,Москва,клиника,14100
 sterilizatsiya-koshki,Стерилизация кошки,Cat spay (female),F,Москва,сеть,12500
-sterilizatsiya-koshki,Стерилизация кошки,Cat spay (female),G,Москва,сеть,9500
+sterilizatsiya-koshki,Стерилизация кошки,Cat spay (female),G,Москва,сеть,10500
 sterilizatsiya-koshki,Стерилизация кошки,Cat spay (female),H,Москва,сеть,11560
 sterilizatsiya-koshki,Стерилизация кошки,Cat spay (female),I,Москва,сеть,15000
 sterilizatsiya-koshki,Стерилизация кошки,Cat spay (female),J,Москва,клиника,7000
 sterilizatsiya-koshki,Стерилизация кошки,Cat spay (female),K,Москва,сеть,8500
 sterilizatsiya-koshki,Стерилизация кошки,Cat spay (female),L,Москва,клиника,15520
-sterilizatsiya-koshki,Стерилизация кошки,Cat spay (female),M,Санкт-Петербург,сеть,12000
+sterilizatsiya-koshki,Стерилизация кошки,Cat spay (female),M,Санкт-Петербург,сеть,12600
 sterilizatsiya-koshki,Стерилизация кошки,Cat spay (female),N,Санкт-Петербург,сеть,10000
 sterilizatsiya-koshki,Стерилизация кошки,Cat spay (female),O,Санкт-Петербург,сеть,27400
 sterilizatsiya-koshki,Стерилизация кошки,Cat spay (female),P,Санкт-Петербург,сеть,7500
@@ -158,16 +158,16 @@ kastratsiya-kobelya,Кастрация кобеля (до 10 кг),"Dog neuter (
 kastratsiya-kobelya,Кастрация кобеля (до 10 кг),"Dog neuter (male, ≤10 kg)",D,Москва,клиника,6480
 kastratsiya-kobelya,Кастрация кобеля (до 10 кг),"Dog neuter (male, ≤10 kg)",E,Москва,клиника,14800
 kastratsiya-kobelya,Кастрация кобеля (до 10 кг),"Dog neuter (male, ≤10 kg)",F,Москва,сеть,14000
-kastratsiya-kobelya,Кастрация кобеля (до 10 кг),"Dog neuter (male, ≤10 kg)",G,Москва,сеть,15000
+kastratsiya-kobelya,Кастрация кобеля (до 10 кг),"Dog neuter (male, ≤10 kg)",G,Москва,сеть,17000
 kastratsiya-kobelya,Кастрация кобеля (до 10 кг),"Dog neuter (male, ≤10 kg)",H,Москва,сеть,9745
 kastratsiya-kobelya,Кастрация кобеля (до 10 кг),"Dog neuter (male, ≤10 kg)",I,Москва,сеть,20200
 kastratsiya-kobelya,Кастрация кобеля (до 10 кг),"Dog neuter (male, ≤10 kg)",J,Москва,клиника,7200
 kastratsiya-kobelya,Кастрация кобеля (до 10 кг),"Dog neuter (male, ≤10 kg)",K,Москва,сеть,10500
 kastratsiya-kobelya,Кастрация кобеля (до 10 кг),"Dog neuter (male, ≤10 kg)",L,Москва,клиника,16250
-kastratsiya-kobelya,Кастрация кобеля (до 10 кг),"Dog neuter (male, ≤10 kg)",M,Санкт-Петербург,сеть,12800
+kastratsiya-kobelya,Кастрация кобеля (до 10 кг),"Dog neuter (male, ≤10 kg)",M,Санкт-Петербург,сеть,13500
 kastratsiya-kobelya,Кастрация кобеля (до 10 кг),"Dog neuter (male, ≤10 kg)",N,Санкт-Петербург,сеть,10000
 kastratsiya-kobelya,Кастрация кобеля (до 10 кг),"Dog neuter (male, ≤10 kg)",O,Санкт-Петербург,сеть,17700
-kastratsiya-kobelya,Кастрация кобеля (до 10 кг),"Dog neuter (male, ≤10 kg)",P,Санкт-Петербург,сеть,6000
+kastratsiya-kobelya,Кастрация кобеля (до 10 кг),"Dog neuter (male, ≤10 kg)",P,Санкт-Петербург,сеть,8400
 kastratsiya-kobelya,Кастрация кобеля (до 10 кг),"Dog neuter (male, ≤10 kg)",Q,Краснодар,сеть,5450
 kastratsiya-kobelya,Кастрация кобеля (до 10 кг),"Dog neuter (male, ≤10 kg)",R,Казань,клиника,9000
 kastratsiya-kobelya,Кастрация кобеля (до 10 кг),"Dog neuter (male, ≤10 kg)",S,Новосибирск,сеть,12000
@@ -188,16 +188,16 @@ sterilizatsiya-suki,Стерилизация суки (до 10 кг),"Dog spay (
 sterilizatsiya-suki,Стерилизация суки (до 10 кг),"Dog spay (female, ≤10 kg)",D,Москва,клиника,7350
 sterilizatsiya-suki,Стерилизация суки (до 10 кг),"Dog spay (female, ≤10 kg)",E,Москва,клиника,17100
 sterilizatsiya-suki,Стерилизация суки (до 10 кг),"Dog spay (female, ≤10 kg)",F,Москва,сеть,16000
-sterilizatsiya-suki,Стерилизация суки (до 10 кг),"Dog spay (female, ≤10 kg)",G,Москва,сеть,13000
+sterilizatsiya-suki,Стерилизация суки (до 10 кг),"Dog spay (female, ≤10 kg)",G,Москва,сеть,16000
 sterilizatsiya-suki,Стерилизация суки (до 10 кг),"Dog spay (female, ≤10 kg)",H,Москва,сеть,13790
 sterilizatsiya-suki,Стерилизация суки (до 10 кг),"Dog spay (female, ≤10 kg)",I,Москва,сеть,21700
 sterilizatsiya-suki,Стерилизация суки (до 10 кг),"Dog spay (female, ≤10 kg)",J,Москва,клиника,7000
 sterilizatsiya-suki,Стерилизация суки (до 10 кг),"Dog spay (female, ≤10 kg)",K,Москва,сеть,11500
 sterilizatsiya-suki,Стерилизация суки (до 10 кг),"Dog spay (female, ≤10 kg)",L,Москва,клиника,25200
-sterilizatsiya-suki,Стерилизация суки (до 10 кг),"Dog spay (female, ≤10 kg)",M,Санкт-Петербург,сеть,16800
+sterilizatsiya-suki,Стерилизация суки (до 10 кг),"Dog spay (female, ≤10 kg)",M,Санкт-Петербург,сеть,17700
 sterilizatsiya-suki,Стерилизация суки (до 10 кг),"Dog spay (female, ≤10 kg)",N,Санкт-Петербург,сеть,13000
 sterilizatsiya-suki,Стерилизация суки (до 10 кг),"Dog spay (female, ≤10 kg)",O,Санкт-Петербург,сеть,36500
-sterilizatsiya-suki,Стерилизация суки (до 10 кг),"Dog spay (female, ≤10 kg)",P,Санкт-Петербург,сеть,9000
+sterilizatsiya-suki,Стерилизация суки (до 10 кг),"Dog spay (female, ≤10 kg)",P,Санкт-Петербург,сеть,11400
 sterilizatsiya-suki,Стерилизация суки (до 10 кг),"Dog spay (female, ≤10 kg)",Q,Краснодар,сеть,7000
 sterilizatsiya-suki,Стерилизация суки (до 10 кг),"Dog spay (female, ≤10 kg)",R,Казань,клиника,10000
 sterilizatsiya-suki,Стерилизация суки (до 10 кг),"Dog spay (female, ≤10 kg)",S,Новосибирск,сеть,18000
@@ -223,10 +223,10 @@ kesarevo-koshka,Кесарево сечение кошке,"C-section, cat",I,М
 kesarevo-koshka,Кесарево сечение кошке,"C-section, cat",J,Москва,клиника,16000
 kesarevo-koshka,Кесарево сечение кошке,"C-section, cat",K,Москва,сеть,20100
 kesarevo-koshka,Кесарево сечение кошке,"C-section, cat",L,Москва,клиника,29310
-kesarevo-koshka,Кесарево сечение кошке,"C-section, cat",M,Санкт-Петербург,сеть,26000
+kesarevo-koshka,Кесарево сечение кошке,"C-section, cat",M,Санкт-Петербург,сеть,27300
 kesarevo-koshka,Кесарево сечение кошке,"C-section, cat",N,Санкт-Петербург,сеть,22000
 kesarevo-koshka,Кесарево сечение кошке,"C-section, cat",O,Санкт-Петербург,сеть,36500
-kesarevo-koshka,Кесарево сечение кошке,"C-section, cat",P,Санкт-Петербург,сеть,13000
+kesarevo-koshka,Кесарево сечение кошке,"C-section, cat",P,Санкт-Петербург,сеть,15600
 kesarevo-koshka,Кесарево сечение кошке,"C-section, cat",Q,Краснодар,сеть,10900
 kesarevo-koshka,Кесарево сечение кошке,"C-section, cat",S,Новосибирск,сеть,9000
 kesarevo-koshka,Кесарево сечение кошке,"C-section, cat",T,Екатеринбург,сеть,5300
@@ -302,7 +302,7 @@ chipirovanie,Чипирование,Microchipping,I,Москва,сеть,2000
 chipirovanie,Чипирование,Microchipping,J,Москва,клиника,1800
 chipirovanie,Чипирование,Microchipping,K,Москва,сеть,5100
 chipirovanie,Чипирование,Microchipping,L,Москва,клиника,1500
-chipirovanie,Чипирование,Microchipping,M,Санкт-Петербург,сеть,2800
+chipirovanie,Чипирование,Microchipping,M,Санкт-Петербург,сеть,2900
 chipirovanie,Чипирование,Microchipping,N,Санкт-Петербург,сеть,2800
 chipirovanie,Чипирование,Microchipping,O,Санкт-Петербург,сеть,4300
 chipirovanie,Чипирование,Microchipping,P,Санкт-Петербург,сеть,2500
@@ -326,12 +326,13 @@ obrabotka-kleshchi,Обработка от клещей и блох (проце�
 obrabotka-kleshchi,Обработка от клещей и блох (процедура),Tick/flea treatment (procedure),C,Москва,клиника,1050
 obrabotka-kleshchi,Обработка от клещей и блох (процедура),Tick/flea treatment (procedure),D,Москва,клиника,260
 obrabotka-kleshchi,Обработка от клещей и блох (процедура),Tick/flea treatment (procedure),F,Москва,сеть,500
+obrabotka-kleshchi,Обработка от клещей и блох (процедура),Tick/flea treatment (procedure),I,Москва,сеть,400
 obrabotka-kleshchi,Обработка от клещей и блох (процедура),Tick/flea treatment (procedure),J,Москва,клиника,1500
 obrabotka-kleshchi,Обработка от клещей и блох (процедура),Tick/flea treatment (procedure),K,Москва,сеть,350
 obrabotka-kleshchi,Обработка от клещей и блох (процедура),Tick/flea treatment (procedure),L,Москва,клиника,480
 obrabotka-kleshchi,Обработка от клещей и блох (процедура),Tick/flea treatment (procedure),M,Санкт-Петербург,сеть,700
 obrabotka-kleshchi,Обработка от клещей и блох (процедура),Tick/flea treatment (procedure),N,Санкт-Петербург,сеть,700
-obrabotka-kleshchi,Обработка от клещей и блох (процедура),Tick/flea treatment (procedure),P,Санкт-Петербург,сеть,500
+obrabotka-kleshchi,Обработка от клещей и блох (процедура),Tick/flea treatment (procedure),P,Санкт-Петербург,сеть,600
 obrabotka-kleshchi,Обработка от клещей и блох (процедура),Tick/flea treatment (procedure),Q,Краснодар,сеть,180
 obrabotka-kleshchi,Обработка от клещей и блох (процедура),Tick/flea treatment (procedure),R,Казань,клиника,250
 obrabotka-kleshchi,Обработка от клещей и блох (процедура),Tick/flea treatment (procedure),T,Екатеринбург,сеть,150
@@ -342,7 +343,7 @@ uzi-bryushnoy,УЗИ брюшной полости,Abdominal ultrasound,A,Мос
 uzi-bryushnoy,УЗИ брюшной полости,Abdominal ultrasound,B,Москва,клиника,6580
 uzi-bryushnoy,УЗИ брюшной полости,Abdominal ultrasound,C,Москва,клиника,7500
 uzi-bryushnoy,УЗИ брюшной полости,Abdominal ultrasound,D,Москва,клиника,3390
-uzi-bryushnoy,УЗИ брюшной полости,Abdominal ultrasound,E,Москва,клиника,2800
+uzi-bryushnoy,УЗИ брюшной полости,Abdominal ultrasound,E,Москва,клиника,3200
 uzi-bryushnoy,УЗИ брюшной полости,Abdominal ultrasound,F,Москва,сеть,5100
 uzi-bryushnoy,УЗИ брюшной полости,Abdominal ultrasound,G,Москва,сеть,2500
 uzi-bryushnoy,УЗИ брюшной полости,Abdominal ultrasound,H,Москва,сеть,4350
@@ -350,7 +351,7 @@ uzi-bryushnoy,УЗИ брюшной полости,Abdominal ultrasound,I,Мос
 uzi-bryushnoy,УЗИ брюшной полости,Abdominal ultrasound,J,Москва,клиника,3000
 uzi-bryushnoy,УЗИ брюшной полости,Abdominal ultrasound,K,Москва,сеть,3300
 uzi-bryushnoy,УЗИ брюшной полости,Abdominal ultrasound,L,Москва,клиника,5280
-uzi-bryushnoy,УЗИ брюшной полости,Abdominal ultrasound,M,Санкт-Петербург,сеть,5000
+uzi-bryushnoy,УЗИ брюшной полости,Abdominal ultrasound,M,Санкт-Петербург,сеть,5200
 uzi-bryushnoy,УЗИ брюшной полости,Abdominal ultrasound,N,Санкт-Петербург,сеть,5000
 uzi-bryushnoy,УЗИ брюшной полости,Abdominal ultrasound,O,Санкт-Петербург,сеть,7100
 uzi-bryushnoy,УЗИ брюшной полости,Abdominal ultrasound,P,Санкт-Петербург,сеть,4000
@@ -379,7 +380,7 @@ uzi-serdtsa,ЭхоКГ (УЗИ сердца),Echocardiography,I,Москва,с�
 uzi-serdtsa,ЭхоКГ (УЗИ сердца),Echocardiography,J,Москва,клиника,3000
 uzi-serdtsa,ЭхоКГ (УЗИ сердца),Echocardiography,K,Москва,сеть,3300
 uzi-serdtsa,ЭхоКГ (УЗИ сердца),Echocardiography,L,Москва,клиника,4070
-uzi-serdtsa,ЭхоКГ (УЗИ сердца),Echocardiography,M,Санкт-Петербург,сеть,2200
+uzi-serdtsa,ЭхоКГ (УЗИ сердца),Echocardiography,M,Санкт-Петербург,сеть,2300
 uzi-serdtsa,ЭхоКГ (УЗИ сердца),Echocardiography,N,Санкт-Петербург,сеть,2200
 uzi-serdtsa,ЭхоКГ (УЗИ сердца),Echocardiography,O,Санкт-Петербург,сеть,6800
 uzi-serdtsa,ЭхоКГ (УЗИ сердца),Echocardiography,P,Санкт-Петербург,сеть,2500
@@ -428,10 +429,10 @@ ekg,ЭКГ,ECG,I,Москва,сеть,3000
 ekg,ЭКГ,ECG,J,Москва,клиника,1800
 ekg,ЭКГ,ECG,K,Москва,сеть,3000
 ekg,ЭКГ,ECG,L,Москва,клиника,2260
-ekg,ЭКГ,ECG,M,Санкт-Петербург,сеть,2200
+ekg,ЭКГ,ECG,M,Санкт-Петербург,сеть,2300
 ekg,ЭКГ,ECG,N,Санкт-Петербург,сеть,1200
 ekg,ЭКГ,ECG,O,Санкт-Петербург,сеть,3300
-ekg,ЭКГ,ECG,P,Санкт-Петербург,сеть,1800
+ekg,ЭКГ,ECG,P,Санкт-Петербург,сеть,2150
 ekg,ЭКГ,ECG,Q,Краснодар,сеть,1700
 ekg,ЭКГ,ECG,R,Казань,клиника,2000
 ekg,ЭКГ,ECG,S,Новосибирск,сеть,2000
@@ -552,12 +553,12 @@ uz-chistka-zubov,УЗ-чистка зубов,Ultrasonic dental scaling,D,Мос
 uz-chistka-zubov,УЗ-чистка зубов,Ultrasonic dental scaling,E,Москва,клиника,4700
 uz-chistka-zubov,УЗ-чистка зубов,Ultrasonic dental scaling,F,Москва,сеть,6500
 uz-chistka-zubov,УЗ-чистка зубов,Ultrasonic dental scaling,G,Москва,сеть,4950
-uz-chistka-zubov,УЗ-чистка зубов,Ultrasonic dental scaling,H,Москва,сеть,3630
+uz-chistka-zubov,УЗ-чистка зубов,Ultrasonic dental scaling,H,Москва,сеть,4430
 uz-chistka-zubov,УЗ-чистка зубов,Ultrasonic dental scaling,I,Москва,сеть,4950
 uz-chistka-zubov,УЗ-чистка зубов,Ultrasonic dental scaling,J,Москва,клиника,4000
 uz-chistka-zubov,УЗ-чистка зубов,Ultrasonic dental scaling,K,Москва,сеть,3700
 uz-chistka-zubov,УЗ-чистка зубов,Ultrasonic dental scaling,L,Москва,клиника,5780
-uz-chistka-zubov,УЗ-чистка зубов,Ultrasonic dental scaling,M,Санкт-Петербург,сеть,5500
+uz-chistka-zubov,УЗ-чистка зубов,Ultrasonic dental scaling,M,Санкт-Петербург,сеть,5800
 uz-chistka-zubov,УЗ-чистка зубов,Ultrasonic dental scaling,N,Санкт-Петербург,сеть,4600
 uz-chistka-zubov,УЗ-чистка зубов,Ultrasonic dental scaling,O,Санкт-Петербург,сеть,17700
 uz-chistka-zubov,УЗ-чистка зубов,Ultrasonic dental scaling,P,Санкт-Петербург,сеть,5000
@@ -585,10 +586,10 @@ udalenie-zuba,Удаление зуба (простое),Simple tooth extraction
 udalenie-zuba,Удаление зуба (простое),Simple tooth extraction,J,Москва,клиника,850
 udalenie-zuba,Удаление зуба (простое),Simple tooth extraction,K,Москва,сеть,450
 udalenie-zuba,Удаление зуба (простое),Simple tooth extraction,L,Москва,клиника,920
-udalenie-zuba,Удаление зуба (простое),Simple tooth extraction,M,Санкт-Петербург,сеть,1100
+udalenie-zuba,Удаление зуба (простое),Simple tooth extraction,M,Санкт-Петербург,сеть,1200
 udalenie-zuba,Удаление зуба (простое),Simple tooth extraction,N,Санкт-Петербург,сеть,1000
 udalenie-zuba,Удаление зуба (простое),Simple tooth extraction,O,Санкт-Петербург,сеть,4000
-udalenie-zuba,Удаление зуба (простое),Simple tooth extraction,P,Санкт-Петербург,сеть,1000
+udalenie-zuba,Удаление зуба (простое),Simple tooth extraction,P,Санкт-Петербург,сеть,1200
 udalenie-zuba,Удаление зуба (простое),Simple tooth extraction,Q,Краснодар,сеть,600
 udalenie-zuba,Удаление зуба (простое),Simple tooth extraction,R,Казань,клиника,2000
 udalenie-zuba,Удаление зуба (простое),Simple tooth extraction,S,Новосибирск,сеть,4500
@@ -616,7 +617,7 @@ strizhka-kogtey,Стрижка когтей кошке,"Nail trim, cat",L,Мос
 strizhka-kogtey,Стрижка когтей кошке,"Nail trim, cat",M,Санкт-Петербург,сеть,900
 strizhka-kogtey,Стрижка когтей кошке,"Nail trim, cat",N,Санкт-Петербург,сеть,800
 strizhka-kogtey,Стрижка когтей кошке,"Nail trim, cat",O,Санкт-Петербург,сеть,1300
-strizhka-kogtey,Стрижка когтей кошке,"Nail trim, cat",P,Санкт-Петербург,сеть,800
+strizhka-kogtey,Стрижка когтей кошке,"Nail trim, cat",P,Санкт-Петербург,сеть,600
 strizhka-kogtey,Стрижка когтей кошке,"Nail trim, cat",Q,Краснодар,сеть,480
 strizhka-kogtey,Стрижка когтей кошке,"Nail trim, cat",R,Казань,клиника,300
 strizhka-kogtey,Стрижка когтей кошке,"Nail trim, cat",S,Новосибирск,сеть,800
@@ -666,10 +667,10 @@ kapelnitsa,Внутривенная инфузия (капельница),IV inf
 kapelnitsa,Внутривенная инфузия (капельница),IV infusion,J,Москва,клиника,2000
 kapelnitsa,Внутривенная инфузия (капельница),IV infusion,K,Москва,сеть,800
 kapelnitsa,Внутривенная инфузия (капельница),IV infusion,L,Москва,клиника,4620
-kapelnitsa,Внутривенная инфузия (капельница),IV infusion,M,Санкт-Петербург,сеть,1800
+kapelnitsa,Внутривенная инфузия (капельница),IV infusion,M,Санкт-Петербург,сеть,1900
 kapelnitsa,Внутривенная инфузия (капельница),IV infusion,N,Санкт-Петербург,сеть,1200
 kapelnitsa,Внутривенная инфузия (капельница),IV infusion,O,Санкт-Петербург,сеть,2700
-kapelnitsa,Внутривенная инфузия (капельница),IV infusion,P,Санкт-Петербург,сеть,1000
+kapelnitsa,Внутривенная инфузия (капельница),IV infusion,P,Санкт-Петербург,сеть,1200
 kapelnitsa,Внутривенная инфузия (капельница),IV infusion,Q,Краснодар,сеть,460
 kapelnitsa,Внутривенная инфузия (капельница),IV infusion,S,Новосибирск,сеть,800
 kapelnitsa,Внутривенная инфузия (капельница),IV infusion,T,Екатеринбург,сеть,1450
@@ -712,11 +713,12 @@ inyektsiya,Инъекция п/к или в/м,SC/IM injection,AA,Санкт-П�
 inyektsiya,Инъекция п/к или в/м,SC/IM injection,AB,Санкт-Петербург,клиника,370
 inyektsiya,Инъекция п/к или в/м,SC/IM injection,AC,Екатеринбург,клиника,120
 statsionar,"Стационар, сутки","Hospitalization, 24 h",B,Москва,клиника,6500
+statsionar,"Стационар, сутки","Hospitalization, 24 h",E,Москва,клиника,10500
 statsionar,"Стационар, сутки","Hospitalization, 24 h",F,Москва,сеть,2000
 statsionar,"Стационар, сутки","Hospitalization, 24 h",H,Москва,сеть,1271
 statsionar,"Стационар, сутки","Hospitalization, 24 h",K,Москва,сеть,1600
 statsionar,"Стационар, сутки","Hospitalization, 24 h",L,Москва,клиника,8090
-statsionar,"Стационар, сутки","Hospitalization, 24 h",M,Санкт-Петербург,сеть,12000
+statsionar,"Стационар, сутки","Hospitalization, 24 h",M,Санкт-Петербург,сеть,12600
 statsionar,"Стационар, сутки","Hospitalization, 24 h",O,Санкт-Петербург,сеть,15800
 statsionar,"Стационар, сутки","Hospitalization, 24 h",S,Новосибирск,сеть,2000
 statsionar,"Стационар, сутки","Hospitalization, 24 h",U,Краснодар,сеть,400
@@ -737,7 +739,7 @@ vyzov-na-dom,Вызов врача на дом,Home visit,Y,Казань,кли�
 vyzov-na-dom,Вызов врача на дом,Home visit,Z,Казань,клиника,500
 narkoz-ingalyatsionny,Ингаляционный наркоз (базовая единица),Inhalation anesthesia (base unit),A,Москва,сеть,8439
 narkoz-ingalyatsionny,Ингаляционный наркоз (базовая единица),Inhalation anesthesia (base unit),B,Москва,клиника,10630
-narkoz-ingalyatsionny,Ингаляционный наркоз (базовая единица),Inhalation anesthesia (base unit),C,Москва,клиника,7000
+narkoz-ingalyatsionny,Ингаляционный наркоз (базовая единица),Inhalation anesthesia (base unit),C,Москва,клиника,7500
 narkoz-ingalyatsionny,Ингаляционный наркоз (базовая единица),Inhalation anesthesia (base unit),E,Москва,клиника,8400
 narkoz-ingalyatsionny,Ингаляционный наркоз (базовая единица),Inhalation anesthesia (base unit),F,Москва,сеть,4000
 narkoz-ingalyatsionny,Ингаляционный наркоз (базовая единица),Inhalation anesthesia (base unit),H,Москва,сеть,2530
@@ -792,9 +794,9 @@ evtanaziya,Эвтаназия кошки / мелкого животного,"Eu
 evtanaziya,Эвтаназия кошки / мелкого животного,"Euthanasia, cat / small pet",AD,Екатеринбург,клиника,3200
 krematsiya,Общая кремация мелкого животного,"Communal cremation, small pet",B,Москва,клиника,5400
 krematsiya,Общая кремация мелкого животного,"Communal cremation, small pet",D,Москва,клиника,2930
-krematsiya,Общая кремация мелкого животного,"Communal cremation, small pet",F,Москва,сеть,3800
-krematsiya,Общая кремация мелкого животного,"Communal cremation, small pet",H,Москва,сеть,3080
-krematsiya,Общая кремация мелкого животного,"Communal cremation, small pet",J,Москва,клиника,1800
+krematsiya,Общая кремация мелкого животного,"Communal cremation, small pet",F,Москва,сеть,4000
+krematsiya,Общая кремация мелкого животного,"Communal cremation, small pet",H,Москва,сеть,3100
+krematsiya,Общая кремация мелкого животного,"Communal cremation, small pet",J,Москва,клиника,3000
 krematsiya,Общая кремация мелкого животного,"Communal cremation, small pet",K,Москва,сеть,4300
 krematsiya,Общая кремация мелкого животного,"Communal cremation, small pet",L,Москва,клиника,4600
 krematsiya,Общая кремация мелкого животного,"Communal cremation, small pet",M,Санкт-Петербург,сеть,2000
